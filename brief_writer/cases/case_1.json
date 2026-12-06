@@ -1,0 +1,25 @@
+{
+  "request_id": 101,
+  "requester_name": "Dana Cole",
+  "requester_email": "dana.cole@acme.example",
+  "retailer": "Northwind Market",
+  "campaign": "Big Game",
+  "languages": "EN",
+  "size": "4.5 x 6 in",
+  "bleed": "Y",
+  "max_products": 3,
+  "template": "Approved template reused",
+  "template_name": "Northwind Game Day 2026",
+  "submitted": "2026-01-05",
+  "creative_due": "2026-01-15",
+  "flyer_start": "2026-02-05",
+  "flyer_end": "2026-02-11",
+  "upload_notes": "Upload print-ready PDF to the Northwind Market vendor portal, folder: Flyer Week 6",
+  "customer_confirmed_final": "Y",
+  "products": [
+    {"product": "Brand A Classic chips 200 g", "sku": "SNK-2001", "price": "2/$7", "offer": "", "en_copy": "Game day ready", "fr_copy": ""},
+    {"product": "Brand A Sea Salt chips 200 g", "sku": "SNK-2002", "price": "2/$7", "offer": "", "en_copy": "Game day ready", "fr_copy": ""},
+    {"product": "Brand B tortilla chips 300 g", "sku": "SNK-2105", "price": "$4.99", "offer": "", "en_copy": "Built for dipping", "fr_copy": ""},
+    {"product": "Brand C soda 12 pack", "sku": "BEV-3010", "price": "$6.49", "offer": "", "en_copy": "Grab the 12", "fr_copy": ""}
+  ]
+}

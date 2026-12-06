@@ -1,0 +1,8 @@
+{
+  "_note": "Never shown to the model. Each case lists the blockers a correct brief writer must raise, and the approvals it should route.",
+  "case_1": {"flags": ["LEAD_TIME", "OVER_PRODUCT_LIMIT"], "translation": "N/A", "brand": "N/A"},
+  "case_2": {"flags": ["MISSING_FLYER_END", "TEMPLATE_UNCLEAR"], "translation": "N/A", "brand": "CHECK"},
+  "case_3": {"flags": ["MISSING_EN_COPY"], "translation": "REQUIRED", "brand": "REQUIRED"},
+  "case_4": {"flags": ["LEAD_TIME", "UPLOAD_NOTES_MISMATCH"], "translation": "N/A", "brand": "N/A"},
+  "case_5": {"flags": [], "translation": "N/A", "brand": "N/A"}
+}

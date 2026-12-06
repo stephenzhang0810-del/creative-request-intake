@@ -1,0 +1,23 @@
+{
+  "request_id": 103,
+  "requester_name": "Luc Tremblay",
+  "requester_email": "luc.tremblay@acme.example",
+  "retailer": "Pinecrest Foods",
+  "campaign": "Valentine's",
+  "languages": "Bilingual",
+  "size": "3 x 4 in",
+  "bleed": "Y",
+  "max_products": 2,
+  "template": "New template",
+  "template_name": "",
+  "submitted": "2026-01-02",
+  "creative_due": "2026-01-26",
+  "flyer_start": "2026-02-08",
+  "flyer_end": "2026-02-14",
+  "upload_notes": "Upload to the Pinecrest Foods supplier portal as a print-ready PDF",
+  "customer_confirmed_final": "Y",
+  "products": [
+    {"product": "Brand C soda 6 pack", "sku": "BEV-3006", "price": "$3.99", "offer": "", "en_copy": "", "fr_copy": "Un toast a deux"},
+    {"product": "Brand A Classic chips 200 g", "sku": "SNK-2001", "price": "$3.49", "offer": "", "en_copy": "", "fr_copy": "Pour la soiree"}
+  ]
+}
