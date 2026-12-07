@@ -1,5 +1,0 @@
-__pycache__/
-*.pyc
-.pytest_cache/
-intake_flow/demo_output/
-.env
